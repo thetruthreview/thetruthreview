@@ -23,6 +23,17 @@ export interface Investigation {
  */
 export const investigations: Investigation[] = [
   {
+    href: "/manforcex",
+    name: "ManForceX",
+    headline: "ManForceX Review: Does the Six-Herb Formula Hold Up?",
+    title: "ManForceX Review: Ingredients, Price & Where to Buy",
+    category: "Men's Health",
+    summary:
+      "A made-in-USA men's capsule built on six named botanicals, with Tongkat Ali at a stated 100:1 concentration alongside horny goat weed, saw palmetto, sarsaparilla, nettle leaf and boron. We go through the label, the official prices, the five bonuses and the 60-day guarantee.",
+    image: "/manforcex/images/manforcex-hero.webp",
+    imageAlt: "ManForceX natural male support formula bottles",
+  },
+  {
     href: "/villora",
     name: "Villora",
     headline: "Villora Review: Can One Capsule Really Replace Three Bottles?",
