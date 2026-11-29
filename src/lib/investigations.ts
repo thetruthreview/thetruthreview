@@ -23,6 +23,17 @@ export interface Investigation {
  */
 export const investigations: Investigation[] = [
   {
+    href: "/phytomemone",
+    name: "PhytomemOne",
+    headline: "PhytomemOne Review: Are Ten Ingredients Better Than Three?",
+    title: "PhytomemOne Review: Ingredients, Price & Where to Buy",
+    category: "Brain & Memory",
+    summary:
+      "A once-daily brain support tablet with ten named ingredients, including trademarked Morosil red orange extract and true Ceylon cinnamon named down to the species. We go through the full list, the official prices, the three guides that come with every package and the 60-day guarantee.",
+    image: "/phytomemone/images/phytomemone-hero.webp",
+    imageAlt: "PhytomemOne brain support tablet bottles",
+  },
+  {
     href: "/manforcex",
     name: "ManForceX",
     headline: "ManForceX Review: Does the Six-Herb Formula Hold Up?",
