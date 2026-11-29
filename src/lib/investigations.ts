@@ -23,6 +23,17 @@ export interface Investigation {
  */
 export const investigations: Investigation[] = [
   {
+    href: "/dermaessential",
+    name: "DermaEssential",
+    headline: "DermaEssential Review: Is Biotin Alone Enough for Nails?",
+    title: "DermaEssential Review: Ingredients, Price & Where to Buy",
+    category: "Hair, Skin & Nails",
+    summary:
+      "A made-in-USA capsule for skin, hair and nails with six named nutrients: biotin, vitamin C, B3, B5, zinc and horsetail extract, a plant source of silicon. We go through the label, the official prices, the six bonuses, the 60-day guarantee and the one thing to tell your doctor before a blood test.",
+    image: "/dermaessential/images/dermaessential-hero.webp",
+    imageAlt: "DermaEssential skin, hair and nail supplement bottles",
+  },
+  {
     href: "/phytomemone",
     name: "PhytomemOne",
     headline: "PhytomemOne Review: Are Ten Ingredients Better Than Three?",
