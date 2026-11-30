@@ -14,10 +14,14 @@ const fit = (file, out, size) =>
     .webp({ quality: 88 })
     .toFile(`${OUT}/${out}`);
 
-await fit("tsl-prod.png", "kerafirmpro-hero.webp", 1000);
+// Hero and 6-pack both come from the brand's clean 6-bottle render: it carries
+// the correct label text and no burned-in "BEST VALUE" badge (the hero doubles
+// as the /reviews thumbnail, so a badge must never appear in it).
+const clean = await sharp(`${SRC}/prod_6_bottle_clean.png`).trim({ threshold: 5 }).png().toBuffer();
+await sharp(clean).resize({ height: 1000, kernel: "lanczos3" }).webp({ quality: 92 }).toFile(`${OUT}/kerafirmpro-hero.webp`);
 await fit("prod_1_bottle.png", "kerafirmpro-2-bottles.webp", 840);
 await fit("prod_3_bottle.png", "kerafirmpro-3-bottles.webp", 920);
-await fit("prod_6_bottle.png", "kerafirmpro-6-bottles.webp", 1040);
+await sharp(clean).resize(1040, 1040, { fit: "contain", background: { r: 0, g: 0, b: 0, alpha: 0 }, kernel: "lanczos3" }).webp({ quality: 92 }).toFile(`${OUT}/kerafirmpro-6-bottles.webp`);
 
 // Label: trim the white margin, cap width at the house 982px.
 await sharp(`${SRC}/label.png`)
