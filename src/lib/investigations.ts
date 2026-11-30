@@ -23,13 +23,24 @@ export interface Investigation {
  */
 export const investigations: Investigation[] = [
   {
+    href: "/kerafirmpro",
+    name: "KerafirmPro",
+    headline: "KerafirmPro Review: Does a Brush-On Beat a Nail Spray?",
+    title: "KerafirmPro Review: Ingredients, Price & Where to Buy",
+    category: "Nail & Foot Care",
+    summary:
+      "A topical nail solution with a brush built into the cap, carrying undecylenic acid USP at a stated 5% plus tea tree, aloe, flaxseed, almond, lemongrass and lavender. We go through all nine ingredients printed on the bottle, the four-times-a-day routine, the official prices, the three bonuses and exactly what the 60-day guarantee asks you to send back.",
+    image: "/kerafirmpro/images/kerafirmpro-hero.webp",
+    imageAlt: "KerafirmPro brush-on nail solution bottles",
+  },
+  {
     href: "/dermaessential",
     name: "DermaEssential",
     headline: "DermaEssential Review: Is Biotin Alone Enough for Nails?",
     title: "DermaEssential Review: Ingredients, Price & Where to Buy",
     category: "Hair, Skin & Nails",
     summary:
-      "A made-in-USA capsule for skin, hair and nails with six named nutrients: biotin, vitamin C, B3, B5, zinc and horsetail extract, a plant source of silicon. We go through the label, the official prices, the six bonuses, the 60-day guarantee and the one thing to tell your doctor before a blood test.",
+      "A made-in-USA capsule for skin, hair and nails with eight named nutrients: biotin, vitamin C, B3, B5, B6, zinc, calcium and horsetail extract, a plant source of silicon. We go through the label, the official prices, the six bonuses, the 60-day guarantee and the one thing to tell your doctor before a blood test.",
     image: "/dermaessential/images/dermaessential-hero.webp",
     imageAlt: "DermaEssential skin, hair and nail supplement bottles",
   },
@@ -51,7 +62,7 @@ export const investigations: Investigation[] = [
     title: "ManForceX Review: Ingredients, Price & Where to Buy",
     category: "Men's Health",
     summary:
-      "A made-in-USA men's capsule built on six named botanicals, with Tongkat Ali at a stated 100:1 concentration alongside horny goat weed, saw palmetto, sarsaparilla, nettle leaf and boron. We go through the label, the official prices, the five bonuses and the 60-day guarantee.",
+      "A made-in-USA men's capsule built on a 1000 mg blend of nine botanicals printed on the Supplement Facts panel — four of which the sales page never mentions. We go through the label, the official prices, the five bonuses and the 60-day guarantee.",
     image: "/manforcex/images/manforcex-hero.webp",
     imageAlt: "ManForceX natural male support formula bottles",
   },

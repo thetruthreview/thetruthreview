@@ -12,6 +12,7 @@ const nextConfig: NextConfig = {
       { source: "/nervealive", destination: "/nervealive/index.html" },
       { source: "/sugardefender", destination: "/sugardefender/index.html" },
       { source: "/dentavive", destination: "/dentavive/index.html" },
+      { source: "/kerafirmpro", destination: "/kerafirmpro/index.html" },
       { source: "/dermaessential", destination: "/dermaessential/index.html" },
       { source: "/phytomemone", destination: "/phytomemone/index.html" },
       { source: "/manforcex", destination: "/manforcex/index.html" },
