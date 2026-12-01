@@ -23,6 +23,17 @@ export interface Investigation {
  */
 export const investigations: Investigation[] = [
   {
+    href: "/neweraprotect",
+    name: "NewEra Protect",
+    headline: "NewEra Protect Review: Can a Capsule Support Bladder Control?",
+    title: "NewEra Protect Review: Ingredients, Price & Where to Buy",
+    category: "Women's Health",
+    summary:
+      "A non-hormonal 2-capsule daily formula for women with varuna, horsetail, boswellia, resveratrol, zinc and vitamin D3 for bladder comfort and pelvic floor strength. We go through every dose on the label, the official prices, the two bonus programs and the 60-day guarantee.",
+    image: "/neweraprotect/images/neweraprotect-hero.webp",
+    imageAlt: "NewEra Protect advanced female support bottles",
+  },
+  {
     href: "/kerafirmpro",
     name: "KerafirmPro",
     headline: "KerafirmPro Review: Does a Brush-On Beat a Nail Spray?",

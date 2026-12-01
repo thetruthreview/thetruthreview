@@ -32,6 +32,7 @@ const PAGES = {
   "/terms": ["src/app/terms/page.tsx"],
   "/best-brain-supplement": ["src/app/best-brain-supplement/page.tsx", "src/lib/best-brain.ts"],
   // Static landing pages served from /public.
+  "/neweraprotect": ["public/neweraprotect/index.html"],
   "/breathizen": ["public/breathizen/index.html"],
   "/sodapeak": ["public/sodapeak/index.html"],
   "/sodatide": ["public/sodatide/index.html"],

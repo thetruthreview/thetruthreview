@@ -8,6 +8,7 @@ const nextConfig: NextConfig = {
   async rewrites() {
     return [
       { source: "/breathizen", destination: "/breathizen/index.html" },
+      { source: "/neweraprotect", destination: "/neweraprotect/index.html" },
       { source: "/klaronail", destination: "/klaronail/index.html" },
       { source: "/nervealive", destination: "/nervealive/index.html" },
       { source: "/sugardefender", destination: "/sugardefender/index.html" },

@@ -29,6 +29,7 @@ export default function sitemap(): MetadataRoute.Sitemap {
     page("/reviews", 0.8, "weekly"),
     page("/best-brain-supplement", 0.9, "monthly"),
     // Static landing pages served from /public.
+    page("/neweraprotect", 0.9, "monthly"),
     page("/klaronail", 0.9, "monthly"),
     page("/kerafirmpro", 0.9, "monthly"),
     page("/dermaessential", 0.9, "monthly"),
