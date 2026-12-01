@@ -928,5 +928,18 @@ footer a{color:#F3E8E3}
   </div>
 </footer>
 
+<script data-aff-anchor>
+/* Send each CTA to the price section of the official page: it has one anchor for phones and one for larger screens (767px breakpoint). */
+(function(){
+  var base="https://mwebtracepoint.com/10195/16619/7/?";
+  function apply(){
+    var anchor=window.matchMedia("(max-width: 767px)").matches?"#mobile-section":"#desktop-section";
+    var links=document.querySelectorAll('a[href^="'+base+'"]');
+    for(var i=0;i<links.length;i++){links[i].setAttribute("href",base+anchor);}
+  }
+  apply();
+  window.addEventListener("resize",apply);
+})();
+</script>
 </body>
 </html>
