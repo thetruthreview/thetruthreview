@@ -51,6 +51,11 @@ const PAGES = {
   "/honeyharmony": ["public/honeyharmony/index.html"],
   "/vapolung": ["public/vapolung/index.html"],
   "/klaronail": ["public/klaronail/index.html"],
+  "/kerafirmpro": ["public/kerafirmpro/index.html"],
+  "/dermaessential": ["public/dermaessential/index.html"],
+  "/phytomemone": ["public/phytomemone/index.html"],
+  "/manforcex": ["public/manforcex/index.html"],
+  "/villora": ["public/villora/index.html"],
 };
 
 /** Date (YYYY-MM-DD) of the last commit touching this file, or null. */
