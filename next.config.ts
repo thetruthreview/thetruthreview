@@ -25,6 +25,7 @@ const nextConfig: NextConfig = {
       { source: "/gelagen", destination: "/gelagen/index.html" },
       { source: "/slimtide", destination: "/slimtide/index.html" },
       { source: "/memohoney", destination: "/memohoney/index.html" },
+      { source: "/memodyne", destination: "/memodyne/index.html" },
       { source: "/sodatide", destination: "/sodatide/index.html" },
       { source: "/sodapeak", destination: "/sodapeak/index.html" },
       { source: "/vapocept", destination: "/vapocept/index.html" },

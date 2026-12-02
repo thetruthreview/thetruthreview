@@ -39,6 +39,7 @@ const PAGES = {
   "/sodatide": ["public/sodatide/index.html"],
   "/vapocept": ["public/vapocept/index.html"],
   "/memohoney": ["public/memohoney/index.html"],
+  "/memodyne": ["public/memodyne/index.html"],
   "/slimtide": ["public/slimtide/index.html"],
   "/gelagen": ["public/gelagen/index.html"],
   "/dentavive": ["public/dentavive/index.html"],

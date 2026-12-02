@@ -48,6 +48,7 @@ export default function sitemap(): MetadataRoute.Sitemap {
     page("/gelagen", 0.9, "monthly"),
     page("/slimtide", 0.9, "monthly"),
     page("/memohoney", 0.9, "monthly"),
+    page("/memodyne", 0.9, "monthly"),
     page("/vapocept", 0.9, "monthly"),
     page("/sodatide", 0.9, "monthly"),
     page("/sodapeak", 0.9, "monthly"),

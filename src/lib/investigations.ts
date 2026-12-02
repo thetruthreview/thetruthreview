@@ -23,6 +23,17 @@ export interface Investigation {
  */
 export const investigations: Investigation[] = [
   {
+    href: "/memodyne",
+    name: "Memodyne",
+    headline: "Memodyne Review: Can One Capsule Support Focus and Clarity?",
+    title: "Memodyne Review: Ingredients, Price & Does It Work?",
+    category: "Brain & Memory",
+    summary:
+      "A once-daily cognitive support capsule made in the USA with ginkgo biloba, turmeric, marigold lutein, green tea, D-glucosamine and bamboo extracts. We go through every amount on the label, who should check with a doctor first, the official prices, the five bonuses and the 60-day guarantee.",
+    image: "/memodyne/images/memodyne-hero.webp",
+    imageAlt: "Memodyne cognitive support formula bottles",
+  },
+  {
     href: "/neweraprotect",
     name: "NewEra Protect",
     headline: "NewEra Protect Review: Can a Capsule Support Bladder Control?",

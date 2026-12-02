@@ -129,6 +129,24 @@ export const niches: Niche[] = [
         ctaLabel: "Read Our VapoCept Review",
       },
       {
+        href: "/memodyne",
+        name: "Memodyne",
+        image: "/memodyne/images/memodyne-hero.webp",
+        imageAlt: "Memodyne cognitive support formula bottles",
+        score: 4.7,
+        bestFor: "Best for everyday focus, clarity and energy",
+        approach:
+          "A compact six-ingredient formula built on ginkgo biloba, with turmeric, marigold lutein, green tea, D-glucosamine and bamboo extract.",
+        highlights: [
+          "Every ingredient and extraction ratio on the label",
+          "One capsule a day, no stimulants",
+          "5 free bonus guides with 3 or 6 bottles",
+          "Made in the USA, 60-day guarantee",
+        ],
+        format: "1 capsule a day before a meal",
+        ctaLabel: "Read Our Memodyne Review",
+      },
+      {
         href: "/phytomemone",
         name: "PhytomemOne",
         image: "/phytomemone/images/phytomemone-hero.webp",
