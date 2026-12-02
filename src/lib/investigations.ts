@@ -256,12 +256,12 @@ export const investigations: Investigation[] = [
   {
     href: "/best-brain-supplement",
     name: "Prevagen",
-    headline: "Prevagen vs MemoVolt and NooCube: Which Memory Formula Wins?",
+    headline: "Prevagen vs MemoHoney and NooCube: Which Memory Formula Wins?",
     title: bestBrain.title,
     category: "Brain & Memory",
     summary:
       "What Prevagen's studies and the FTC case really show, and how it compares with the top memory supplements on dosing and evidence.",
-    image: "/products/memovolt.png",
-    imageAlt: "MemoVolt memory supplement",
+    image: "/products/prevagen.png",
+    imageAlt: "Prevagen memory supplement",
   },
 ];

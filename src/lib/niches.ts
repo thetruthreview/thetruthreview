@@ -93,30 +93,12 @@ export const niches: Niche[] = [
     ],
     products: [
       {
-        href: "/best-brain-supplement",
-        name: "MemoVolt",
-        image: "/products/memovolt.png",
-        imageAlt: "MemoVolt memory supplement bottle",
-        score: 4.8,
-        bestFor: "Best overall for memory and brain fog",
-        approach:
-          "Built around how efficiently brain cells take up and use fuel, with saffron, berberine, Ceylon cinnamon and Morosil red orange extract.",
-        highlights: [
-          "Ingredients with published human research behind them",
-          "Targets brain fuel, not just the neurons",
-          "Stimulant-free: no jitters, no afternoon crash",
-          "60-day money-back guarantee",
-        ],
-        format: "Daily capsules",
-        ctaLabel: "Read Our MemoVolt Review",
-      },
-      {
         href: "/memohoney",
         name: "MemoHoney",
         image: "/memohoney/images/memohoney-hero.webp",
         imageAlt: "MemoHoney memory support capsule bottles",
         score: 4.8,
-        bestFor: "Best for circulation-based brain support",
+        bestFor: "Best overall for memory and focus",
         approach:
           "Built around blood flow to the brain, with L-arginine and L-citrulline (nitric oxide precursors), niacin and beta-alanine.",
         highlights: [
@@ -145,6 +127,24 @@ export const niches: Niche[] = [
         ],
         format: "1 capsule a day",
         ctaLabel: "Read Our VapoCept Review",
+      },
+      {
+        href: "/best-brain-supplement",
+        name: "MemoVolt",
+        image: "/products/memovolt.png",
+        imageAlt: "MemoVolt memory supplement bottle",
+        score: 4.6,
+        bestFor: "Best for brain fuel and afternoon fog",
+        approach:
+          "Built around how efficiently brain cells take up and use fuel, with saffron, berberine, Ceylon cinnamon and Morosil red orange extract.",
+        highlights: [
+          "Ingredients with published human research behind them",
+          "Targets brain fuel, not just the neurons",
+          "Stimulant-free: no jitters, no afternoon crash",
+          "60-day money-back guarantee",
+        ],
+        format: "Daily capsules",
+        ctaLabel: "Read Our MemoVolt Review",
       },
       {
         href: "/phytomemone",
@@ -176,7 +176,7 @@ export const niches: Niche[] = [
       },
       {
         q: "Which one should I choose?",
-        a: "If brain fog and slow recall are your main concern, start with our top pick. If you'd rather focus on circulation, look at the formula built around L-arginine and L-citrulline; if you prefer classic botanicals, choose the ginkgo-based option. Each review covers the full label, safety notes and official prices.",
+        a: "For most readers, our top pick is the place to start: it is built around circulation to the brain and prints every dose on the label. If you prefer classic botanicals, choose the ginkgo-based option; if afternoon brain fog is your main concern, look at the formula built around brain fuel. Each review covers the full label, safety notes and official prices.",
       },
       {
         q: "When should I talk to a doctor?",

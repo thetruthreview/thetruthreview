@@ -76,6 +76,18 @@ function Stars({ score }: { score: number }) {
   );
 }
 
+/** Internal review links open in the same tab as normal links; offers stay sponsored and open in a new tab. */
+function linkProps(link?: string) {
+  const href = link ?? "#";
+  return href.startsWith("/")
+    ? { href }
+    : { href, target: "_blank", rel: "nofollow noopener noreferrer sponsored" };
+}
+
+function ctaLabel(p: RankedProduct) {
+  return p.link?.startsWith("/") ? `Read Our ${p.name} Review →` : `Visit Official ${p.name} Website →`;
+}
+
 function ProductImage({ p, size }: { p: RankedProduct; size: "lg" | "sm" }) {
   const box = size === "lg" ? "h-56" : "h-40";
   if (p.image) {
@@ -152,12 +164,10 @@ function WinnerCard({ p }: { p: RankedProduct }) {
         </div>
 
         <a
-          href={p.link ?? "#"}
-          target="_blank"
-          rel="nofollow noopener noreferrer sponsored"
+          {...linkProps(p.link)}
           className="block w-full text-center bg-[var(--brand-gold)] text-white font-bold text-lg uppercase tracking-wide px-6 py-4 rounded-lg hover:bg-[var(--brand-gold-light)] transition-colors mt-6"
         >
-          Visit Official {p.name} Website →
+          {ctaLabel(p)}
         </a>
         {p.ctaNote && (
           <p className="text-center text-xs text-muted-foreground mt-2">{p.ctaNote}</p>
@@ -304,12 +314,10 @@ export function RankingPage({ data }: { data: RankingData }) {
                   <td className="px-2 sm:px-4 py-3">
                     {p.winner ? (
                       <a
-                        href={p.link ?? "#"}
-                        target="_blank"
-                        rel="nofollow noopener noreferrer sponsored"
+                        {...linkProps(p.link)}
                         className="text-[var(--brand-gold)] font-bold hover:underline whitespace-nowrap text-sm"
                       >
-                        View Offer →
+                        {p.link?.startsWith("/") ? "Read Review →" : "View Offer →"}
                       </a>
                     ) : (
                       <span className="text-muted-foreground text-xs sm:text-sm whitespace-nowrap">
@@ -367,12 +375,10 @@ export function RankingPage({ data }: { data: RankingData }) {
               </div>
 
               <a
-                href={winner.link ?? "#"}
-                target="_blank"
-                rel="nofollow noopener noreferrer sponsored"
+                {...linkProps(winner.link)}
                 className="block w-full text-center bg-[var(--brand-gold)] text-white font-bold text-lg uppercase tracking-wide px-6 py-4 rounded-lg hover:bg-[var(--brand-gold-light)] transition-colors mt-5"
               >
-                Visit Official {winner.name} Website →
+                {ctaLabel(winner)}
               </a>
               {winner.ctaNote && (
                 <p className="text-center text-xs text-muted-foreground mt-2">{winner.ctaNote}</p>

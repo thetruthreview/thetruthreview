@@ -31,27 +31,27 @@ export const bestBrain: RankingData = {
   products: [
     {
       rank: 1,
-      name: "MemoVolt",
-      image: "/products/memovolt.png",
-      brand: "by MemoVolt",
+      name: "MemoHoney",
+      image: "/memohoney/images/memohoney-hero.webp",
+      brand: "by MemoHoney",
       score: 4.8,
       winner: true,
-      ratingNote: "Over 71,000 customers",
+      ratingNote: "Our top-rated memory formula",
       bottomLine:
-        "MemoVolt is not just another memory pill. Where most of this category leans on a single hero ingredient and a big advertising budget, MemoVolt is built around compounds that carry real human research — saffron extract, studied for memory and mood; berberine and Ceylon cinnamon, two of the best-researched compounds for glucose metabolism; and Morosil, a Sicilian red orange extract with published trials behind it. The approach is what sets it apart: instead of only targeting neurons directly, it supports how efficiently your brain cells take up fuel in the first place. Clean, stimulant-free, non-GMO, and backed by a 60-day guarantee.",
+        "MemoHoney takes a different route from the rest of this aisle. Instead of one hero ingredient and a big advertising budget, it is built around blood flow to the brain: L-arginine and L-citrulline, which the body uses to make nitric oxide, a molecule that helps blood vessels relax, plus niacin (vitamin B3) for normal energy metabolism and beta-alanine. Every ingredient is printed on the label with its exact dose, there is no proprietary blend, and the routine is one vegetable capsule a day with no artificial stimulants, backed by a 60-day money-back guarantee.",
       pros: [
-        "Supports sharper recall and everyday mental clarity",
-        "Helps clear the brain fog that builds through the day",
-        "Targets how brain cells take up fuel, not just the neurons",
-        "Stimulant-free — no jitters, no afternoon crash",
+        "Supports everyday memory, focus and mental clarity",
+        "Built around healthy circulation to the brain",
+        "Every dose printed on the label: no proprietary blend",
+        "One vegetable capsule a day, no artificial stimulants",
         "60-Day 100% Money Back Guarantee",
       ],
       cons: [
         "Only available on the official website",
-        "High demand means stock is often limited",
+        "Best results with consistent daily use",
       ],
-      ctaNote: "🔒 6 Bottles at $49 each · Free US Shipping · 3 Free Bonus Guides",
-      link: "https://mwebtracepoint.com/13563/1570/14/?",
+      ctaNote: "Full label, safety notes, official prices and the 4 free bonus guides in our complete review",
+      link: "/memohoney",
     },
     {
       rank: 2,
@@ -118,7 +118,7 @@ export const bestBrain: RankingData = {
   verdictTitle: "Our Final Verdict",
   verdict: [
     "If you landed here researching **Prevagen**, the honest answer is that the claim that sold it did not survive scrutiny. The studies behind it were funded and written by the company itself and never peer-reviewed. The one placebo-controlled trial found no real benefit over a sugar pill. The FDA found the company had failed to report more than a thousand adverse events from its own customers. And in 2024, a federal court ordered the memory claims pulled from its marketing altogether [1]. The product is still on the shelf — but the promise that put it there is gone.",
-    "Across the five formulas we compared, **MemoVolt** was the only one that brought together ingredients with genuine human research behind them, a clear explanation of how it works, and a 60-day money-back guarantee that puts the risk on the company instead of on you.",
+    "Across the five formulas we compared, **MemoHoney** was the only one that combined a clear mechanism, every dose printed on the label, a simple one-capsule routine and a 60-day money-back guarantee that puts the risk on the company instead of on you.",
     "It isn't magic and it won't work overnight. But if you are going to spend money on memory support this year, it's the one we would spend it on.",
   ],
 
