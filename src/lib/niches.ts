@@ -129,24 +129,6 @@ export const niches: Niche[] = [
         ctaLabel: "Read Our VapoCept Review",
       },
       {
-        href: "/best-brain-supplement",
-        name: "MemoVolt",
-        image: "/products/memovolt.png",
-        imageAlt: "MemoVolt memory supplement bottle",
-        score: 4.6,
-        bestFor: "Best for brain fuel and afternoon fog",
-        approach:
-          "Built around how efficiently brain cells take up and use fuel, with saffron, berberine, Ceylon cinnamon and Morosil red orange extract.",
-        highlights: [
-          "Ingredients with published human research behind them",
-          "Targets brain fuel, not just the neurons",
-          "Stimulant-free: no jitters, no afternoon crash",
-          "60-day money-back guarantee",
-        ],
-        format: "Daily capsules",
-        ctaLabel: "Read Our MemoVolt Review",
-      },
-      {
         href: "/phytomemone",
         name: "PhytomemOne",
         image: "/phytomemone/images/phytomemone-hero.webp",
@@ -176,7 +158,7 @@ export const niches: Niche[] = [
       },
       {
         q: "Which one should I choose?",
-        a: "For most readers, our top pick is the place to start: it is built around circulation to the brain and prints every dose on the label. If you prefer classic botanicals, choose the ginkgo-based option; if afternoon brain fog is your main concern, look at the formula built around brain fuel. Each review covers the full label, safety notes and official prices.",
+        a: "For most readers, our top pick is the place to start: it is built around circulation to the brain and prints every dose on the label. If you prefer classic botanicals, choose the ginkgo-based option; if you want the widest range of ingredients in one tablet, look at the ten-ingredient formula. Each review covers the full label, safety notes and official prices.",
       },
       {
         q: "When should I talk to a doctor?",
