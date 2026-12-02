@@ -23,6 +23,17 @@ export interface Investigation {
  */
 export const investigations: Investigation[] = [
   {
+    href: "/thermoignite",
+    name: "Thermo Ignite",
+    headline: "Thermo Ignite Review: Do Weight-Loss Drops Beat Capsules?",
+    title: "Thermo Ignite Review: Ingredients, Price & How to Use",
+    category: "Weight Management",
+    summary:
+      "A weight-management formula taken as liquid drops instead of capsules, built on chromium picolinate, L-carnitine HCL, green tea extract, Gymnema sylvestre and African mango seed. We go through what each of the five ingredients is there to do, the twice-daily routine, the caffeine and blood-sugar cautions the sales page never mentions, the official prices, the three bonuses and the 60-day guarantee.",
+    image: "/thermoignite/images/thermoignite-hero.webp",
+    imageAlt: "Thermo Ignite weight management drops bottles",
+  },
+  {
     href: "/memodyne",
     name: "Memodyne",
     headline: "Memodyne Review: Can One Capsule Support Focus and Clarity?",
