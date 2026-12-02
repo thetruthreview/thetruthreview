@@ -76,6 +76,20 @@ review: it must not open with the brand, and it reaches the product only after
 the problem and the mechanism. Do not adapt a review page for that traffic —
 write it as its own page. None exist yet.
 
+## Health-topic hubs (/reviews/<slug>)
+
+Problem-aware hub pages, one per health niche, rendered by
+`src/app/reviews/[category]/page.tsx` from the data in `src/lib/niches.ts`.
+Model hub: `/reviews/brain`. Order: problem intro in the reader's words (no
+brand) → symptom checklist → mechanism ("why it happens, what a good formula
+targets") → how we ranked → top picks (up to 5) → FAQ.
+
+- List **only products that already have a review page here**; each card's CTA
+  goes to that review page, never straight to the affiliate link.
+- A product's score on the hub must equal the editorial score on its review page.
+- Slugs not in `niches.ts` render the not-found page (noindex). When you add a
+  niche, add it to `src/app/sitemap.ts` and `scripts/page-dates.mjs`.
+
 ## Google Search Console
 
 The site is verified in Google Search Console (URL-prefix property `https://www.thetruthreview.com`) with the file `public/google963148c2f2c81f52.html`. **Never delete or edit that file**, or the property loses verification. The sitemap (`/sitemap.xml`) is submitted there; after publishing a new page, give the owner its URL so they can use "Request indexing".

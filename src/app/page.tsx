@@ -1,4 +1,5 @@
 import type { Metadata } from "next";
+import Link from "next/link";
 import { JsonLd } from "@/components/json-ld";
 import { investigations } from "@/lib/investigations";
 import { absoluteUrl, organizationSchema, pageMetadata, webPageSchema, websiteSchema } from "@/lib/seo";
@@ -72,12 +73,12 @@ export default function HomePage() {
             clinical evidence and the claims behind the sales page.
           </p>
           <div className="flex flex-wrap gap-3 mt-7">
-            <a
+            <Link
               href="/reviews"
               className="inline-block bg-[var(--brand-gold)] text-[var(--brand-navy)] px-6 py-3 rounded font-bold hover:brightness-110 transition"
             >
               Browse all {investigations.length} reviews
-            </a>
+            </Link>
             <a
               href="#concerns"
               className="inline-block border border-white/40 text-white px-6 py-3 rounded font-semibold hover:bg-white/10 transition"
@@ -109,9 +110,9 @@ export default function HomePage() {
               Latest Investigations
             </h2>
           </div>
-          <a href="/reviews" className="text-sm font-semibold text-[var(--brand-navy)] hover:text-[var(--brand-gold)] transition-colors">
+          <Link href="/reviews" className="text-sm font-semibold text-[var(--brand-navy)] hover:text-[var(--brand-gold)] transition-colors">
             See all reviews →
-          </a>
+          </Link>
         </div>
 
         <div className="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-3 gap-6">
@@ -236,12 +237,12 @@ export default function HomePage() {
             Ingredients, prices, bonuses and guarantees — checked against the bottle and the
             official checkout before you spend a penny.
           </p>
-          <a
+          <Link
             href="/reviews"
             className="inline-block bg-[var(--brand-gold)] text-[var(--brand-navy)] px-6 py-3 rounded font-bold hover:brightness-110 transition"
           >
             Browse all reviews
-          </a>
+          </Link>
         </div>
       </section>
     </>

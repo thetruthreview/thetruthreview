@@ -27,6 +27,8 @@ export default function sitemap(): MetadataRoute.Sitemap {
   return [
     page("/", 1, "weekly"),
     page("/reviews", 0.8, "weekly"),
+    // Health-topic hubs (src/lib/niches.ts).
+    page("/reviews/brain", 0.8, "weekly"),
     page("/best-brain-supplement", 0.9, "monthly"),
     // Static landing pages served from /public.
     page("/neweraprotect", 0.9, "monthly"),

@@ -24,6 +24,7 @@ const OUT = resolve(root, "src/lib/page-dates.json");
 const PAGES = {
   "/": ["src/app/page.tsx", "src/lib/investigations.ts"],
   "/reviews": ["src/app/reviews/page.tsx", "src/lib/investigations.ts"],
+  "/reviews/brain": ["src/app/reviews/[category]/page.tsx", "src/lib/niches.ts"],
   "/about": ["src/app/about/page.tsx"],
   "/methodology": ["src/app/methodology/page.tsx"],
   "/contact": ["src/app/contact/page.tsx"],
