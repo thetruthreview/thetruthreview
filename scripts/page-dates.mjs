@@ -40,6 +40,7 @@ const PAGES = {
   "/vapocept": ["public/vapocept/index.html"],
   "/memohoney": ["public/memohoney/index.html"],
   "/memodyne": ["public/memodyne/index.html"],
+  "/glucotex": ["public/glucotex/index.html"],
   "/glucotex/se": ["public/glucotex/se/index.html"],
   "/glucotex/at": ["public/glucotex/at/index.html"],
   "/glucotex/de": ["public/glucotex/de/index.html"],

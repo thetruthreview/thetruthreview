@@ -7,6 +7,7 @@ const nextConfig: NextConfig = {
   // Standalone landing pages served from /public as static HTML.
   async rewrites() {
     return [
+      { source: "/glucotex", destination: "/glucotex/index.html" },
       { source: "/glucotex/se", destination: "/glucotex/se/index.html" },
       { source: "/glucotex/at", destination: "/glucotex/at/index.html" },
       { source: "/glucotex/de", destination: "/glucotex/de/index.html" },

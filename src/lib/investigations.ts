@@ -23,6 +23,17 @@ export interface Investigation {
  */
 export const investigations: Investigation[] = [
   {
+    href: "/glucotex",
+    name: "Glucotex",
+    headline: "Glucotex Review: What Is in the Chromium, Zinc and Magnesium Capsules?",
+    title: "Glucotex Review: Ingredients, Price & Where to Buy",
+    category: "Blood Sugar Support",
+    summary:
+      "A European blood-sugar-support supplement built on chromium picolinate, zinc and magnesium plus five plant extracts. Our review covers what each of the eight ingredients is there for, the EU-authorised health claims the brand may and may not make, the twice-daily routine, the caffeine and blood-sugar cautions the sales page leaves out, and the official prices. Written for its markets: German for Germany and Austria, Swedish for Sweden.",
+    image: "/glucotex/images/glucotex-hero.webp",
+    imageAlt: "Glucotex capsules, three-pack",
+  },
+  {
     href: "/thermoignite",
     name: "Thermo Ignite",
     headline: "Thermo Ignite Review: Do Weight-Loss Drops Beat Capsules?",
