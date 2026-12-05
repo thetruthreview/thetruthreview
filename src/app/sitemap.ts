@@ -31,6 +31,7 @@ export default function sitemap(): MetadataRoute.Sitemap {
     page("/reviews/brain", 0.8, "weekly"),
     page("/best-brain-supplement", 0.9, "monthly"),
     // Static landing pages served from /public.
+    page("/glucotex/se", 0.9, "monthly"),
     page("/glucotex/at", 0.8, "monthly"),
     page("/glucotex/de", 0.9, "monthly"),
     page("/thermoignite", 0.9, "monthly"),
