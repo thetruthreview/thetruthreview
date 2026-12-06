@@ -14,7 +14,7 @@ console.log(`trimmed to ${info.width}x${info.height}`);
 await sharp(SRC)
   .trim({ threshold: 2 })
   .resize({ width: 900, kernel: "lanczos3" })
-  .webp({ quality: 88 })
+  .webp({ quality: 82 })
   .toFile(OUT);
 
 const m = await sharp(OUT).metadata();
