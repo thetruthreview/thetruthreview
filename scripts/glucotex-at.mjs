@@ -52,13 +52,13 @@ sub('<link rel="alternate" hreflang="de-de" href="https://www.thetruthreview.com
     '<link rel="alternate" hreflang="de-de" href="https://www.thetruthreview.com/glucotex/de">');
 
 // --- 4. Titles and descriptions -----------------------------------------
-sub("Glucotex Test (2027): Inhaltsstoffe, Preise &amp; Erfahrungen",
-    "Glucotex Test Österreich (2027): Inhaltsstoffe, Preise &amp; Lieferung",
+sub("Glucotex kaufen? Test 2027: Preise, Inhaltsstoffe &amp; Erfahrungen",
+    "Glucotex in Österreich kaufen: Test 2027, Preise &amp; Lieferung",
     { all: true, min: 3 });
-sub("Glucotex Test (2027): Inhaltsstoffe, Preise & Erfahrungen",
-    "Glucotex Test Österreich (2027): Inhaltsstoffe, Preise & Lieferung");
-sub("Glucotex im Test: Kapseln mit Chrom, Zink und Magnesium sowie f&uuml;nf Pflanzenextrakten. Zugelassene Angaben, offizielle Preise und die 60-Tage-Geld-zur&uuml;ck-Garantie.",
-    "Glucotex im Test f&uuml;r Österreich: Kapseln mit Chrom, Zink und Magnesium. Preise in Euro, Lieferung nach Österreich, Zahlung per EPS und das Rücktrittsrecht nach dem FAGG.");
+sub("Glucotex kaufen? Test 2027: Preise, Inhaltsstoffe & Erfahrungen",
+    "Glucotex in Österreich kaufen: Test 2027, Preise & Lieferung");
+sub("Glucotex kaufen: wo es das Mittel gibt, was es kostet und was drinsteckt. Im Test: Kapseln mit Chrom, Zink und Magnesium sowie f&uuml;nf Pflanzenextrakten. Zugelassene Angaben, offizielle Preise und die 60-Tage-Geld-zur&uuml;ck-Garantie.",
+    "Glucotex in Österreich kaufen: wo es das Mittel gibt und was es kostet. Im Test f&uuml;r Österreich: Kapseln mit Chrom, Zink und Magnesium. Preise in Euro, Lieferung nach Österreich, Zahlung per EPS und das Rücktrittsrecht nach dem FAGG.");
 sub("Glucotex im Test: Kapseln mit Chrom, Zink und Magnesium sowie fünf Pflanzenextrakten. Zugelassene Angaben, offizielle Preise und die 60-Tage-Geld-zurück-Garantie.",
     "Glucotex im Test für Österreich: Kapseln mit Chrom, Zink und Magnesium. Preise in Euro, Lieferung nach Österreich, Zahlung per EPS und das Rücktrittsrecht nach dem FAGG.");
 sub("Kapseln mit Chrom, Zink und Magnesium. Inhaltsstoffe, Preise und die 60-Tage-Garantie.",
