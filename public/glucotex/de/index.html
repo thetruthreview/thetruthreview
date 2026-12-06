@@ -386,6 +386,25 @@ footer a{color:#FBEAE8}
 .steps4{grid-template-columns:repeat(4,1fr)}
 @media(max-width:980px){.steps4{grid-template-columns:repeat(2,1fr);max-width:none}}
 @media(max-width:560px){.steps4{grid-template-columns:1fr;max-width:400px}}
+/* Funnel: hero price block, CTA sub-lines and the sticky mobile buy bar. */
+.heropx{display:grid;grid-template-columns:repeat(3,1fr);gap:8px;margin:4px 0 20px;max-width:460px}
+.heropx a{display:block;text-align:center;text-decoration:none;background:rgba(255,255,255,.12);border:1.5px solid rgba(255,255,255,.3);border-radius:12px;padding:11px 6px;color:#fff;transition:transform .1s,background .2s}
+.heropx a:hover{background:rgba(255,255,255,.22);transform:translateY(-2px)}
+.heropx a.best{background:#fff;border-color:var(--y1);color:var(--ink)}
+.heropx a.best:hover{background:#fff}
+.heropx u{display:block;text-decoration:none;font-size:.67rem;font-weight:800;text-transform:uppercase;letter-spacing:.04em;opacity:.85}
+.heropx b{display:block;font-size:1.12rem;font-weight:900;margin:3px 0 0;line-height:1.1}
+.heropx i{display:block;font-style:normal;font-size:.66rem;opacity:.8;margin-top:2px}
+.heropx a.best u{color:var(--blue2);opacity:1}
+@media(max-width:880px){.heropx{max-width:none}}
+.ctasub{font-size:.82rem;color:var(--muted);margin:9px 0 0;font-weight:700}
+.hero .ctasub,section.blue .ctasub,.cta-band .ctasub{color:#F6E0DE}
+.buybar{position:fixed;left:0;right:0;bottom:0;z-index:60;display:none;align-items:center;gap:12px;padding:9px 13px calc(9px + env(safe-area-inset-bottom));background:rgba(255,255,255,.97);backdrop-filter:blur(6px);border-top:1px solid var(--line);box-shadow:0 -6px 20px rgba(42,20,22,.16)}
+.buybar .px{flex:1;min-width:0;line-height:1.2}
+.buybar .px b{display:block;font-size:1.02rem;font-weight:900;color:var(--blue2)}
+.buybar .px span{display:block;font-size:.7rem;color:var(--muted);font-weight:700}
+.buybar .btn{padding:13px 15px;font-size:.84rem;box-shadow:0 3px 0 #A8832B;white-space:nowrap}
+@media(max-width:880px){.buybar{display:flex}body{padding-bottom:78px}}
 </style>
 </head>
 <body>
@@ -420,8 +439,14 @@ footer a{color:#FBEAE8}
         <li>Vegan, glutenfrei und ohne Gentechnik</li>
         <li>Einmalkauf ohne Abo · 60 Tage Geld-zurück-Garantie</li>
       </ul>
-      <a class="btn btn-lg" href="https://www.fasttrack39.com/PT7PBDZ4/2ZF1D3NB/" rel="sponsored nofollow noopener" target="_blank">Aktuelle Pakete ansehen →</a>
-      <p class="micro">✓ 60 Tage Geld-zurück-Garantie &nbsp;·&nbsp; ✓ Versandkostenfrei ab 2 Packungen</p>
+      <div class="heropx">
+        <a href="https://www.fasttrack39.com/PT7PBDZ4/2ZF1D3NB/" rel="sponsored nofollow noopener" target="_blank"><u>1 Packung</u><b>49,95 €</b><i>+ 4,95 € Versand</i></a>
+        <a class="best" href="https://www.fasttrack39.com/PT7PBDZ4/2ZF1D3NB/" rel="sponsored nofollow noopener" target="_blank"><u>3 Packungen</u><b>36,65 €</b><i>versandfrei · 1,22 € pro Tag</i></a>
+        <a href="https://www.fasttrack39.com/PT7PBDZ4/2ZF1D3NB/" rel="sponsored nofollow noopener" target="_blank"><u>2 Packungen</u><b>39,97 €</b><i>versandfrei</i></a>
+      </div>
+      <a class="btn btn-lg" href="https://www.fasttrack39.com/PT7PBDZ4/2ZF1D3NB/" rel="sponsored nofollow noopener" target="_blank">Paket wählen — ab 1,22 € pro Tag →</a>
+      <p class="ctasub">🧾 Kauf auf Rechnung möglich — Sie zahlen erst nach Erhalt der Ware</p>
+      <p class="micro">✓ 60 Tage Geld-zurück-Garantie &nbsp;·&nbsp; ✓ zusätzlich 14 Tage gesetzliches Widerrufsrecht &nbsp;·&nbsp; ✓ kein Abo</p>
       <p class="micro byline">Von der <span>The Truth Review Redaktion</span> · Aktualisiert am <time datetime="2026-12-05">5. Dezember 2026</time></p>
     </div>
     <div class="hero-img">
@@ -465,7 +490,8 @@ footer a{color:#FBEAE8}
         <p>Glucotex kombiniert <strong>drei Mikronährstoffe mit in der EU zugelassenen gesundheitsbezogenen Angaben</strong> — Chrom, Zink und Magnesium — mit <strong>fünf Pflanzenextrakten</strong>: Zimt, Bittermelone, Gymnema, weißes Maulbeerblatt und Grüntee.</p>
         <p>Die Trennung dieser beiden Gruppen ist der entscheidende Punkt, und sie ist kein Zufall. Für Chrom, Zink und Magnesium hat die EU in der Verordnung (EU) Nr. 432/2012 genau festgelegt, was ausgesagt werden darf. Für die fünf Pflanzenextrakte gibt es keine zugelassene Angabe — sie dürfen deshalb genannt, aber nicht mit einem Wirkversprechen verbunden werden. Ein Anbieter, der das trotzdem tut, bewegt sich außerhalb des Erlaubten.</p>
         <p>Die Einnahme bleibt bewusst einfach: <strong>zwei Kapseln täglich mit einem Glas Wasser</strong>, am besten zu einer Mahlzeit. Kein Pulver, kein Abmessen, kein Anrühren — der Hauptgrund, warum Kapseln im Alltag länger durchgehalten werden als Shakes.</p>
-        <a class="btn" href="https://www.fasttrack39.com/PT7PBDZ4/2ZF1D3NB/" rel="sponsored nofollow noopener" target="_blank">Glucotex beim Anbieter ansehen →</a>
+        <a class="btn" href="https://www.fasttrack39.com/PT7PBDZ4/2ZF1D3NB/" rel="sponsored nofollow noopener" target="_blank">Zum 3er-Paket — 36,65 € pro Packung →</a>
+        <p class="ctasub">90 Tage Vorrat · versandkostenfrei · Einmalkauf ohne Abo</p>
       </div>
     </div>
   </div>
@@ -547,7 +573,8 @@ footer a{color:#FBEAE8}
       <p><strong>Offen aufgeführt:</strong> Der Anbieter nennt alle acht Inhaltsstoffe einzeln und erklärt die Rolle jedes einzelnen — und er trennt dabei sauber zwischen den drei Mikronährstoffen mit zugelassener EU-Angabe und den fünf Pflanzenextrakten. Das ist in dieser Produktkategorie keine Selbstverständlichkeit. Die vollständige Kennzeichnung mit allen Mengenangaben finden Sie wie üblich auf der Packung.</p>
     </div>
     <p class="others">60 Kapseln pro Packung · 2 Kapseln täglich · vegan · glutenfrei · ohne Gentechnik</p>
-    <div class="center" style="margin-top:24px"><a class="btn" href="https://www.fasttrack39.com/PT7PBDZ4/2ZF1D3NB/" rel="sponsored nofollow noopener" target="_blank">Zu den Paketen des Anbieters →</a></div>
+    <div class="center" style="margin-top:24px"><a class="btn" href="https://www.fasttrack39.com/PT7PBDZ4/2ZF1D3NB/" rel="sponsored nofollow noopener" target="_blank">Jetzt bestellen — zahlen Sie erst nach Erhalt →</a>
+    <p class="ctasub" style="text-align:center">Kauf auf Rechnung über Riverty · PayPal · Kreditkarte</p></div>
   </div>
 </section>
 
@@ -566,6 +593,10 @@ footer a{color:#FBEAE8}
       <div class="card"><span class="emo">⚡</span><h3>Energiestoffwechsel</h3><p>Magnesium trägt zu einem normalen Energiestoffwechsel bei.</p></div>
     </div>
     <p class="center micro" style="margin-top:18px">Zugelassene gesundheitsbezogene Angaben gemäß Verordnung (EU) Nr. 432/2012. Für die fünf Pflanzenextrakte ist keine Angabe zugelassen.</p>
+    <div class="center" style="margin-top:26px">
+      <a class="btn" href="https://www.fasttrack39.com/PT7PBDZ4/2ZF1D3NB/" rel="sponsored nofollow noopener" target="_blank">Paket wählen — ab 36,65 € pro Packung →</a>
+      <p class="ctasub">Versandkostenfrei ab 2 Packungen · Kauf auf Rechnung möglich</p>
+    </div>
   </div>
 </section>
 <section class="block ice" id="urteil">
@@ -613,7 +644,8 @@ footer a{color:#FBEAE8}
       </div>
     </div>
     <p class="verdict-line"><strong>Fazit:</strong> Glucotex ist ein sauber aufgesetztes Nahrungsergänzungsmittel, das sich an die EU-Regeln hält, statt große Versprechen zu machen — und genau das spricht für den Anbieter. Wenn Sie eine unkomplizierte tägliche Versorgung mit Chrom, Zink und Magnesium suchen, ist es eine nachvollziehbare Wahl, zumal die 60-Tage-Garantie das Risiko aus der Entscheidung nimmt.</p>
-    <div class="center"><a class="btn" href="https://www.fasttrack39.com/PT7PBDZ4/2ZF1D3NB/" rel="sponsored nofollow noopener" target="_blank">Verfügbarkeit und Preise prüfen →</a></div>
+    <div class="center"><a class="btn" href="https://www.fasttrack39.com/PT7PBDZ4/2ZF1D3NB/" rel="sponsored nofollow noopener" target="_blank">Paket sichern — 60 Tage Rückgaberecht →</a>
+    <p class="ctasub" style="text-align:center">Plus 14 Tage gesetzliches Widerrufsrecht. Sie gehen kein Risiko ein.</p></div>
   </div>
 </section>
 
@@ -655,7 +687,8 @@ footer a{color:#FBEAE8}
           <li><b>Ihr Widerrufsrecht bleibt bestehen</b> — die 60-Tage-Garantie des Anbieters kommt zu den gesetzlichen 14 Tagen hinzu und ersetzt sie nicht.</li>
         </ul>
         <p><strong>Unser Urteil:</strong> Glucotex ist ein reguläres Nahrungsergänzungsmittel. Vorsicht ist bei <em>nachgebauten Shop-Seiten</em> und fremden Marktplatz-Angeboten geboten: Dort gelten weder die Paketpreise noch die Garantie des Anbieters.</p>
-        <a class="btn" href="https://www.fasttrack39.com/PT7PBDZ4/2ZF1D3NB/" rel="sponsored nofollow noopener" target="_blank">Zum offiziellen Shop →</a>
+        <a class="btn" href="https://www.fasttrack39.com/PT7PBDZ4/2ZF1D3NB/" rel="sponsored nofollow noopener" target="_blank">Jetzt bestellen — sicher über den offiziellen Shop →</a>
+        <p class="ctasub">SSL-verschlüsselt · PayPal, Kreditkarte oder Kauf auf Rechnung</p>
       </div>
       <img src="/glucotex/images/glucotex-pack-photo.webp" alt="Glucotex Packung mit Kapseln und einer Zimtstange" width="900" height="900" loading="lazy" decoding="async" style="border-radius:16px">
     </div>
@@ -687,6 +720,10 @@ footer a{color:#FBEAE8}
       <div><b>3</b><h3>Immer zur gleichen Zeit</h3><p>Eine feste Uhrzeit macht aus der Einnahme eine Gewohnheit, die Sie nicht vergessen.</p></div>
       <div><b>4</b><h3>Dranbleiben</h3><p>Eine Packung reicht 30 Tage. Entscheidend ist die Regelmäßigkeit über Wochen, nicht das Tempo.</p></div>
     </div>
+    <div style="margin-top:26px">
+      <a class="btn btn-lg" href="https://www.fasttrack39.com/PT7PBDZ4/2ZF1D3NB/" rel="sponsored nofollow noopener" target="_blank">Risikofrei testen — 109,95 € für 90 Tage →</a>
+      <p class="ctasub">Einmalkauf ohne Abo · versandkostenfrei · 60 Tage Geld-zurück-Garantie</p>
+    </div>
     <p class="micro" style="margin-top:20px">Individuelle Erfahrungen können variieren. Glucotex ist kein Arzneimittel.</p>
   </div>
 </section>
@@ -705,7 +742,7 @@ footer a{color:#FBEAE8}
           <img src="/glucotex/images/glucotex-1-pack.webp" alt="Glucotex, 1 Packung" width="200" height="200" loading="lazy" decoding="async">
           <p class="price">49,95<sup>€</sup><small>pro<br>Packung</small></p>
           <ul><li>✓ 1,67 € pro Tag</li><li>✓ 60-Tage-Garantie</li></ul>
-          <a class="btn btn-grey" href="https://www.fasttrack39.com/PT7PBDZ4/2ZF1D3NB/" rel="sponsored nofollow noopener" target="_blank">🛒 Jetzt bestellen</a>
+          <a class="btn btn-grey" href="https://www.fasttrack39.com/PT7PBDZ4/2ZF1D3NB/" rel="sponsored nofollow noopener" target="_blank">🛒 1 Packung bestellen</a>
           <p class="total">Gesamt: <b>54,90 €</b> inkl. 4,95 € Versand</p>
         </div>
       </div>
@@ -716,7 +753,7 @@ footer a{color:#FBEAE8}
           <img src="/glucotex/images/glucotex-3-packs.webp" alt="Glucotex, 3 Packungen" width="200" height="200" loading="lazy" decoding="async">
           <p class="price">36,65<sup>€</sup><small>pro<br>Packung</small></p>
           <ul><li class="hlt">✓ Nur 1,22 € pro Tag</li><li class="hlt">✓ Sie sparen 54 %</li><li>✓ Versandkostenfrei</li><li>✓ 60-Tage-Garantie</li></ul>
-          <a class="btn btn-lg" href="https://www.fasttrack39.com/PT7PBDZ4/2ZF1D3NB/" rel="sponsored nofollow noopener" target="_blank">🛒 Jetzt bestellen</a>
+          <a class="btn btn-lg" href="https://www.fasttrack39.com/PT7PBDZ4/2ZF1D3NB/" rel="sponsored nofollow noopener" target="_blank">🛒 3er-Paket bestellen</a>
           <p class="total">Gesamt: <b>109,95 €</b> · versandfrei</p>
         </div>
       </div>
@@ -727,7 +764,7 @@ footer a{color:#FBEAE8}
           <img src="/glucotex/images/glucotex-2-packs.webp" alt="Glucotex, 2 Packungen" width="200" height="200" loading="lazy" decoding="async">
           <p class="price">39,97<sup>€</sup><small>pro<br>Packung</small></p>
           <ul><li>✓ 1,33 € pro Tag</li><li>✓ Sie sparen 50 %</li><li>✓ Versandkostenfrei</li><li>✓ 60-Tage-Garantie</li></ul>
-          <a class="btn btn-grey" href="https://www.fasttrack39.com/PT7PBDZ4/2ZF1D3NB/" rel="sponsored nofollow noopener" target="_blank">🛒 Jetzt bestellen</a>
+          <a class="btn btn-grey" href="https://www.fasttrack39.com/PT7PBDZ4/2ZF1D3NB/" rel="sponsored nofollow noopener" target="_blank">🛒 2er-Paket bestellen</a>
           <p class="total">Gesamt: <b>79,95 €</b> · versandfrei</p>
         </div>
       </div>
@@ -757,7 +794,7 @@ footer a{color:#FBEAE8}
     <h2>Wo kann man Glucotex kaufen?</h2>
     <p>Glucotex wird über den eigenen Shop des Anbieters verkauft. Nur dort gelten die oben genannten Paketpreise, der versandkostenfreie Versand ab zwei Packungen und die 60-Tage-Geld-zurück-Garantie.</p>
     <p>Angebote auf Marktplätzen oder nachgebaute Shop-Seiten stammen von Dritten. Dort ist weder gesichert, dass es sich um die Originalware handelt, noch greift die Garantie des Anbieters.</p>
-    <a class="btn" href="https://www.fasttrack39.com/PT7PBDZ4/2ZF1D3NB/" rel="sponsored nofollow noopener" target="_blank">Zur offiziellen Bestellseite →</a>
+    <a class="btn" href="https://www.fasttrack39.com/PT7PBDZ4/2ZF1D3NB/" rel="sponsored nofollow noopener" target="_blank">Jetzt Paket wählen — direkt zur Kasse →</a>
   </div>
 </section>
 <section class="block" id="faq">
@@ -819,6 +856,11 @@ footer a{color:#FBEAE8}
     <p>Glucotex™ ist eine Marke des jeweiligen Inhabers. © 2026 The Truth Review. Alle Rechte vorbehalten.</p>
   </div>
 </footer>
+
+<div class="buybar">
+  <div class="px"><b>ab 36,65 € pro Packung</b><span>3er-Paket · versandfrei · 1,22 € pro Tag</span></div>
+  <a class="btn" href="https://www.fasttrack39.com/PT7PBDZ4/2ZF1D3NB/" rel="sponsored nofollow noopener" target="_blank">Paket wählen</a>
+</div>
 
 </body>
 </html>

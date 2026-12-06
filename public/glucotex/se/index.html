@@ -391,6 +391,25 @@ footer a{color:#FBEAE8}
 .steps4{grid-template-columns:repeat(4,1fr)}
 @media(max-width:980px){.steps4{grid-template-columns:repeat(2,1fr);max-width:none}}
 @media(max-width:560px){.steps4{grid-template-columns:1fr;max-width:400px}}
+/* Funnel: hero price block, CTA sub-lines and the sticky mobile buy bar. */
+.heropx{display:grid;grid-template-columns:repeat(3,1fr);gap:8px;margin:4px 0 20px;max-width:460px}
+.heropx a{display:block;text-align:center;text-decoration:none;background:rgba(255,255,255,.12);border:1.5px solid rgba(255,255,255,.3);border-radius:12px;padding:11px 6px;color:#fff;transition:transform .1s,background .2s}
+.heropx a:hover{background:rgba(255,255,255,.22);transform:translateY(-2px)}
+.heropx a.best{background:#fff;border-color:var(--y1);color:var(--ink)}
+.heropx a.best:hover{background:#fff}
+.heropx u{display:block;text-decoration:none;font-size:.67rem;font-weight:800;text-transform:uppercase;letter-spacing:.04em;opacity:.85}
+.heropx b{display:block;font-size:1.12rem;font-weight:900;margin:3px 0 0;line-height:1.1}
+.heropx i{display:block;font-style:normal;font-size:.66rem;opacity:.8;margin-top:2px}
+.heropx a.best u{color:var(--blue2);opacity:1}
+@media(max-width:880px){.heropx{max-width:none}}
+.ctasub{font-size:.82rem;color:var(--muted);margin:9px 0 0;font-weight:700}
+.hero .ctasub,section.blue .ctasub,.cta-band .ctasub{color:#F6E0DE}
+.buybar{position:fixed;left:0;right:0;bottom:0;z-index:60;display:none;align-items:center;gap:12px;padding:9px 13px calc(9px + env(safe-area-inset-bottom));background:rgba(255,255,255,.97);backdrop-filter:blur(6px);border-top:1px solid var(--line);box-shadow:0 -6px 20px rgba(42,20,22,.16)}
+.buybar .px{flex:1;min-width:0;line-height:1.2}
+.buybar .px b{display:block;font-size:1.02rem;font-weight:900;color:var(--blue2)}
+.buybar .px span{display:block;font-size:.7rem;color:var(--muted);font-weight:700}
+.buybar .btn{padding:13px 15px;font-size:.84rem;box-shadow:0 3px 0 #A8832B;white-space:nowrap}
+@media(max-width:880px){.buybar{display:flex}body{padding-bottom:78px}}
 </style>
 </head>
 <body>
@@ -425,8 +444,14 @@ footer a{color:#FBEAE8}
         <li>Vegansk, glutenfri och utan GMO</li>
         <li>Engångsköp utan prenumeration · 60 dagars garanti</li>
       </ul>
-      <a class="btn btn-lg" href="https://www.fasttrack39.com/PT7PBDZ4/2ZDP2R8N/" rel="sponsored nofollow noopener" target="_blank">Se aktuella paket →</a>
-      <p class="micro">✓ 60 dagars pengarna-tillbaka-garanti &nbsp;·&nbsp; ✓ Fri frakt från 2 paket</p>
+      <div class="heropx">
+        <a href="https://www.fasttrack39.com/PT7PBDZ4/2ZDP2R8N/" rel="sponsored nofollow noopener" target="_blank"><u>1 paket</u><b>695 kr</b><i>+ 69 kr frakt</i></a>
+        <a class="best" href="https://www.fasttrack39.com/PT7PBDZ4/2ZDP2R8N/" rel="sponsored nofollow noopener" target="_blank"><u>3 paket</u><b>449 kr</b><i>fri frakt · ca 15 kr per dag</i></a>
+        <a href="https://www.fasttrack39.com/PT7PBDZ4/2ZDP2R8N/" rel="sponsored nofollow noopener" target="_blank"><u>2 paket</u><b>549 kr</b><i>fri frakt</i></a>
+      </div>
+      <a class="btn btn-lg" href="https://www.fasttrack39.com/PT7PBDZ4/2ZDP2R8N/" rel="sponsored nofollow noopener" target="_blank">Välj paket — från ca 15 kr per dag →</a>
+      <p class="ctasub">💙 Betala med Swish och Mobilt BankID — klart på några sekunder</p>
+      <p class="micro">✓ 60 dagars pengarna-tillbaka-garanti &nbsp;·&nbsp; ✓ dessutom 14 dagars lagstadgad ångerrätt &nbsp;·&nbsp; ✓ ingen prenumeration</p>
       <p class="micro byline">Av <span>The Truth Review redaktion</span> · Uppdaterad <time datetime="2026-12-05">5 december 2026</time></p>
     </div>
     <div class="hero-img">
@@ -470,7 +495,7 @@ footer a{color:#FBEAE8}
         <p>Glucotex kombinerar <strong>tre mikronäringsämnen med godkända hälsopåståenden i EU</strong> — krom, zink och magnesium — med <strong>fem växtextrakt</strong>: kanel, bittermelon, gymnema, vitt mullbärsblad och grönt te.</p>
         <p>Att de två grupperna hålls isär är den avgörande punkten, och det är inte en slump. För krom, zink och magnesium har EU i förordning (EU) nr 432/2012 bestämt exakt vad som får påstås. För de fem växtextrakten finns inget godkänt påstående — de får därför nämnas, men inte kopplas till ett löfte om effekt. En säljare som ändå gör det rör sig utanför det tillåtna.</p>
         <p>Intaget är medvetet enkelt: <strong>två kapslar om dagen med ett glas vatten</strong>, helst till en måltid. Inget pulver, inget att mäta upp, inget att blanda — huvudskälet till att kapslar håller längre i vardagen än shakes.</p>
-        <a class="btn" href="https://www.fasttrack39.com/PT7PBDZ4/2ZDP2R8N/" rel="sponsored nofollow noopener" target="_blank">Se Glucotex hos tillverkaren →</a>
+        <a class="btn" href="https://www.fasttrack39.com/PT7PBDZ4/2ZDP2R8N/" rel="sponsored nofollow noopener" target="_blank">Till trepaketet — 449 kr per paket →</a>
       </div>
     </div>
   </div>
@@ -552,7 +577,7 @@ footer a{color:#FBEAE8}
       <p><strong>Öppet redovisat:</strong> Tillverkaren namnger alla åtta ingredienser var för sig och förklarar vad var och en gör — och håller tydligt isär de tre mikronäringsämnena med godkänt EU-påstående från de fem växtextrakten. Det är långtifrån självklart i den här produktkategorin. Den fullständiga märkningen med alla mängder finns på förpackningen, som kommer direkt från tillverkningen i Tyskland.</p>
     </div>
     <p class="others">60 kapslar per paket · 2 kapslar om dagen · vegansk · glutenfri · utan GMO</p>
-    <div class="center" style="margin-top:24px"><a class="btn" href="https://www.fasttrack39.com/PT7PBDZ4/2ZDP2R8N/" rel="sponsored nofollow noopener" target="_blank">Till tillverkarens paket →</a></div>
+    <div class="center" style="margin-top:24px"><a class="btn" href="https://www.fasttrack39.com/PT7PBDZ4/2ZDP2R8N/" rel="sponsored nofollow noopener" target="_blank">Beställ nu — betala med Swish →</a></div>
   </div>
 </section>
 
@@ -571,6 +596,7 @@ footer a{color:#FBEAE8}
       <div class="card"><span class="emo">⚡</span><h3>Energiomsättning</h3><p>Magnesium bidrar till normal energiomsättning.</p></div>
     </div>
     <p class="center micro" style="margin-top:18px">Godkända hälsopåståenden enligt förordning (EU) nr 432/2012. För de fem växtextrakten finns inget godkänt påstående.</p>
+    <p class="center" style="margin-top:22px"><a class="btn btn-lg" href="https://www.fasttrack39.com/PT7PBDZ4/2ZDP2R8N/" rel="sponsored nofollow noopener" target="_blank">Välj paket — från 449 kr per paket →</a></p>
   </div>
 </section>
 <section class="block ice" id="omdome">
@@ -619,7 +645,7 @@ footer a{color:#FBEAE8}
       </div>
     </div>
     <p class="verdict-line"><strong>Slutsats:</strong> Glucotex är ett städat upplagt kosttillskott som håller sig till EU:s regler i stället för att utlova stora saker — och just det talar för tillverkaren. Söker du en okomplicerad daglig tillförsel av krom, zink och magnesium är det ett begripligt val, särskilt eftersom 60-dagarsgarantin tar risken ur beslutet.</p>
-    <div class="center"><a class="btn" href="https://www.fasttrack39.com/PT7PBDZ4/2ZDP2R8N/" rel="sponsored nofollow noopener" target="_blank">Kontrollera pris och tillgänglighet →</a></div>
+    <div class="center"><a class="btn" href="https://www.fasttrack39.com/PT7PBDZ4/2ZDP2R8N/" rel="sponsored nofollow noopener" target="_blank">Säkra ditt paket — 60 dagars returrätt →</a></div>
   </div>
 </section>
 
@@ -661,7 +687,7 @@ footer a{color:#FBEAE8}
           <li><b>Din ångerrätt gäller ändå</b> — distansavtalslagen ger dig 14 dagar, och de räknas från dagen efter att du tagit emot varan. Garantin kommer utöver det.</li>
         </ul>
         <p><strong>Vårt omdöme:</strong> Glucotex är ett helt vanligt kosttillskott. Var försiktig med <em>kopierade butikssidor</em> och erbjudanden från tredje part: där gäller varken paketpriserna eller tillverkarens garanti.</p>
-        <a class="btn" href="https://www.fasttrack39.com/PT7PBDZ4/2ZDP2R8N/" rel="sponsored nofollow noopener" target="_blank">Till den officiella butiken →</a>
+        <a class="btn" href="https://www.fasttrack39.com/PT7PBDZ4/2ZDP2R8N/" rel="sponsored nofollow noopener" target="_blank">Beställ nu — tryggt i den officiella butiken →</a>
       </div>
       <img src="/glucotex/images/glucotex-pack-photo.webp" alt="Paket med Glucotex tillsammans med kapslar och en kanelstång" width="900" height="900" loading="lazy" decoding="async" style="border-radius:16px">
     </div>
@@ -694,6 +720,7 @@ footer a{color:#FBEAE8}
       <div><b>4</b><h3>Håll i det</h3><p>Ett paket räcker i 30 dagar. Det avgörande är regelbundenheten över veckor, inte tempot.</p></div>
     </div>
     <p class="micro" style="margin-top:20px">Individuella erfarenheter kan variera. Glucotex är inte ett läkemedel.</p>
+    <p class="center" style="margin-top:22px"><a class="btn btn-lg" href="https://www.fasttrack39.com/PT7PBDZ4/2ZDP2R8N/" rel="sponsored nofollow noopener" target="_blank">Pröva utan risk — 1 347 kr för 90 dagar →</a></p>
   </div>
 </section>
 
@@ -711,7 +738,7 @@ footer a{color:#FBEAE8}
           <img src="/glucotex/images/glucotex-1-pack.webp" alt="Glucotex, 1 paket" width="200" height="200" loading="lazy" decoding="async">
           <p class="price">695<small>kr per<br>paket</small></p>
           <ul><li>✓ Ca 23 kr per dag</li><li>✓ 60 dagars garanti</li></ul>
-          <a class="btn btn-grey" href="https://www.fasttrack39.com/PT7PBDZ4/2ZDP2R8N/" rel="sponsored nofollow noopener" target="_blank">🛒 Beställ nu</a>
+          <a class="btn btn-grey" href="https://www.fasttrack39.com/PT7PBDZ4/2ZDP2R8N/" rel="sponsored nofollow noopener" target="_blank">🛒 Beställ 1 paket</a>
           <p class="total">Totalt: <b>764,00 kr</b> inkl. 69,00 kr frakt</p>
         </div>
       </div>
@@ -722,7 +749,7 @@ footer a{color:#FBEAE8}
           <img src="/glucotex/images/glucotex-3-packs.webp" alt="Glucotex, 3 paket" width="200" height="200" loading="lazy" decoding="async">
           <p class="price">449<small>kr per<br>paket</small></p>
           <ul><li class="hlt">✓ Bara ca 15 kr per dag</li><li class="hlt">✓ Du sparar 54 %</li><li>✓ Fri frakt</li><li>✓ 60 dagars garanti</li></ul>
-          <a class="btn btn-lg" href="https://www.fasttrack39.com/PT7PBDZ4/2ZDP2R8N/" rel="sponsored nofollow noopener" target="_blank">🛒 Beställ nu</a>
+          <a class="btn btn-lg" href="https://www.fasttrack39.com/PT7PBDZ4/2ZDP2R8N/" rel="sponsored nofollow noopener" target="_blank">🛒 Beställ trepaketet</a>
           <p class="total">Totalt: <b>1 347,00 kr</b> · fri frakt</p>
         </div>
       </div>
@@ -733,7 +760,7 @@ footer a{color:#FBEAE8}
           <img src="/glucotex/images/glucotex-2-packs.webp" alt="Glucotex, 2 paket" width="200" height="200" loading="lazy" decoding="async">
           <p class="price">549<small>kr per<br>paket</small></p>
           <ul><li>✓ Ca 18 kr per dag</li><li>✓ Du sparar 50 %</li><li>✓ Fri frakt</li><li>✓ 60 dagars garanti</li></ul>
-          <a class="btn btn-grey" href="https://www.fasttrack39.com/PT7PBDZ4/2ZDP2R8N/" rel="sponsored nofollow noopener" target="_blank">🛒 Beställ nu</a>
+          <a class="btn btn-grey" href="https://www.fasttrack39.com/PT7PBDZ4/2ZDP2R8N/" rel="sponsored nofollow noopener" target="_blank">🛒 Beställ tvåpaketet</a>
           <p class="total">Totalt: <b>1 098,00 kr</b> · fri frakt</p>
         </div>
       </div>
@@ -763,7 +790,7 @@ footer a{color:#FBEAE8}
     <p>Glucotex säljs i Sverige via tillverkarens egen butik. Bara där gäller paketpriserna ovan, den fria frakten från två paket och 60 dagars pengarna-tillbaka-garanti.</p>
     <p>För Sverige har tillverkaren en egen kassa med priser i kronor, Swish och Trustly som betalsätt och landsnumret +46. Beställningen går direkt till Sverige och skickas från Tyskland.</p>
     <p>Erbjudanden på marknadsplatser eller kopierade butikssidor kommer från tredje part. Där är det varken säkert att det rör sig om originalvaran eller att tillverkarens garanti gäller.</p>
-    <a class="btn" href="https://www.fasttrack39.com/PT7PBDZ4/2ZDP2R8N/" rel="sponsored nofollow noopener" target="_blank">Till den officiella beställningssidan →</a>
+    <a class="btn" href="https://www.fasttrack39.com/PT7PBDZ4/2ZDP2R8N/" rel="sponsored nofollow noopener" target="_blank">Välj paket nu — direkt till kassan →</a>
   </div>
 </section>
 <section class="block" id="faq">
@@ -791,7 +818,7 @@ footer a{color:#FBEAE8}
     <img src="/glucotex/images/glucotex-3-packs.webp" alt="Glucotex, trepaket" width="280" height="280" loading="lazy" decoding="async">
     <h2>Redo för din <span class="hl">nya dagsrutin?</span></h2>
     <p>Två kapslar om dagen med krom, zink och magnesium — från omkring 15 kronor per dag i trepaketet, fri frakt från två paket och 60 dagars pengarna-tillbaka-garanti.</p>
-    <a class="btn btn-lg" href="https://www.fasttrack39.com/PT7PBDZ4/2ZDP2R8N/" rel="sponsored nofollow noopener" target="_blank">Välj ditt paket →</a>
+    <a class="btn btn-lg" href="https://www.fasttrack39.com/PT7PBDZ4/2ZDP2R8N/" rel="sponsored nofollow noopener" target="_blank">Välj paket — från 449 kr per paket →</a>
     <p style="font-size:.85rem;color:#EFC9C6;margin:14px auto 0">🔒 Engångsköp · ingen prenumeration · leverans inom 3–5 dagar</p>
   </div>
 </div>
@@ -827,5 +854,9 @@ footer a{color:#FBEAE8}
   </div>
 </footer>
 
+<div class="buybar">
+  <div class="px"><b>från 449 kr per paket</b><span>trepaket · fri frakt · ca 15 kr per dag</span></div>
+  <a class="btn" href="https://www.fasttrack39.com/PT7PBDZ4/2ZDP2R8N/" rel="sponsored nofollow noopener" target="_blank">Välj paket</a>
+</div>
 </body>
 </html>
