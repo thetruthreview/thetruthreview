@@ -46,13 +46,10 @@ s = s.replace(/(\d+,\d{2})<sup>€<\/sup>/g, "<sup>€</sup>$1"); // price block
 sub('<html lang="de-DE">', '<html lang="de-AT">');
 sub('<meta property="og:locale" content="de_DE">', '<meta property="og:locale" content="de_AT">');
 sub('"inLanguage": "de-DE"', '"inLanguage": "de-AT"');
-sub(
-  '<link rel="alternate" hreflang="de-de" href="https://www.thetruthreview.com/glucotex/at">' + nl +
-  '<link rel="alternate" hreflang="x-default" href="https://www.thetruthreview.com/glucotex/at">',
-  '<link rel="alternate" hreflang="de-at" href="https://www.thetruthreview.com/glucotex/at">' + nl +
-  '<link rel="alternate" hreflang="de-de" href="https://www.thetruthreview.com/glucotex/de">' + nl +
-  '<link rel="alternate" hreflang="x-default" href="https://www.thetruthreview.com/glucotex/de">',
-);
+// After step 1 every /glucotex/de became /glucotex/at, including the de-DE
+// alternate, which must keep pointing at the German page.
+sub('<link rel="alternate" hreflang="de-de" href="https://www.thetruthreview.com/glucotex/at">',
+    '<link rel="alternate" hreflang="de-de" href="https://www.thetruthreview.com/glucotex/de">');
 
 // --- 4. Titles and descriptions -----------------------------------------
 sub("Glucotex Test (2027): Inhaltsstoffe, Preise &amp; Erfahrungen",
@@ -98,8 +95,8 @@ sub("<span>🚚 Versandfrei ab 2 Packungen</span>",
     "<span>🚚 Lieferung nach Österreich</span>");
 
 // --- 8. Austrian framing in the hero and the buying section -------------
-sub("Wir haben uns angesehen, was drinsteckt, was es kostet und wo der Hersteller schweigt.",
-    "Wir haben uns angesehen, was drinsteckt, was es in Österreich kostet und wo der Hersteller schweigt.");
+sub("Wir haben uns angesehen, was drinsteckt, wie die Einnahme funktioniert und welches Paket sich lohnt.",
+    "Wir haben uns angesehen, was drinsteckt, wie die Einnahme funktioniert und welches Paket sich in Österreich lohnt.");
 sub("<p>Angebote auf Marktplätzen oder nachgebaute Shop-Seiten stammen von Dritten. Dort ist weder gesichert, dass es sich um die Originalware handelt, noch greift die Garantie des Anbieters.</p>",
     "<p>Für Österreich führt der Anbieter einen eigenen Checkout mit Preisen in Euro, EPS als Zahlungsart und der Telefonvorwahl +43. Bestellt wird dort direkt nach Österreich, versandt wird aus Deutschland.</p>" + nl +
     "    <p>Angebote auf Marktplätzen oder nachgebaute Shop-Seiten stammen von Dritten. Dort ist weder gesichert, dass es sich um die Originalware handelt, noch greift die Garantie des Anbieters.</p>");
