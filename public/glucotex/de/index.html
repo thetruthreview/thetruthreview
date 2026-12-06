@@ -192,7 +192,7 @@ body{margin:0;font:17px/1.65 Nunito,system-ui,-apple-system,"Segoe UI",Roboto,Ar
 img{max-width:100%;height:auto;display:block}
 a{color:var(--blue2)}
 h1,h2,h3{font-family:Nunito,system-ui,sans-serif;font-weight:900;line-height:1.15;margin:0 0 .55em;color:var(--ink)}
-h1{font-size:clamp(1.95rem,4.6vw,3rem);color:#fff}
+h1{font-size:clamp(1.95rem,4.6vw,3rem);color:#fff}.hero h1{font-size:clamp(1.8rem,3.4vw,2.35rem);line-height:1.1;margin-bottom:.4em}
 h2{font-size:clamp(1.6rem,3.4vw,2.3rem)}
 h3{font-size:1.15rem;font-weight:800}
 p{margin:0 0 1em}
@@ -224,14 +224,14 @@ header nav a:hover{color:var(--blue2)}
 .btn-sm{padding:10px 16px;font-size:.82rem;box-shadow:0 3px 0 #A8832B}
 .btn-grey{background:linear-gradient(#D1D1D1 49%,#BDBDBD 50%);box-shadow:0 4px 0 #9A9A9A,0 8px 18px rgba(0,0,0,.12)}
 
-.hero{background:radial-gradient(circle at 70% 40%,var(--sky) 0%,var(--deep) 45%,var(--navy) 100%);color:#E6F5FC;padding:46px 0 40px}
+.hero{background:radial-gradient(circle at 70% 40%,var(--sky) 0%,var(--deep) 45%,var(--navy) 100%);color:#E6F5FC;padding:24px 0 26px}
 .hero .wrap{display:grid;grid-template-columns:1.1fr .9fr;gap:36px;align-items:center}
-.pill{display:inline-block;background:rgba(255,255,255,.14);border:1px solid rgba(255,255,255,.25);color:#fff;font-weight:700;font-size:.8rem;padding:6px 14px;border-radius:999px;margin-bottom:14px}
-.lead{font-size:1.1rem;color:#FBEAE8}
-.checks{list-style:none;padding:0;margin:0 0 22px;display:grid;gap:8px}
+.pill{display:inline-block;background:rgba(255,255,255,.14);border:1px solid rgba(255,255,255,.25);color:#fff;font-weight:700;font-size:.8rem;padding:5px 13px;border-radius:999px;margin-bottom:9px}
+.lead{font-size:1.1rem;color:#FBEAE8}.hero .lead{font-size:1rem;line-height:1.45;margin:0 0 14px}
+.checks{list-style:none;padding:0;margin:0 0 22px;display:grid;gap:8px}.hero .checks{margin-bottom:14px;gap:6px;font-size:.95rem}
 .checks li{padding-left:32px;position:relative;font-weight:700;color:#fff}
 .checks li::before{content:"✓";position:absolute;left:0;top:1px;width:22px;height:22px;border-radius:50%;background:var(--y1);color:#000;font-size:.8rem;display:flex;align-items:center;justify-content:center;font-weight:900}
-.hero .micro{color:#EFC9C6;margin-top:12px}
+.hero .micro{color:#EFC9C6;margin-top:8px;font-size:.8rem}.hero .byline{margin-top:6px;font-size:.76rem;opacity:.85}
 .hero-img img{filter:drop-shadow(0 18px 30px rgba(0,0,0,.35))}
 @media(max-width:880px){.hero .wrap{grid-template-columns:1fr;gap:18px}.hero-img{order:-1;max-width:280px;margin:0 auto}}
 
@@ -387,8 +387,8 @@ footer a{color:#FBEAE8}
 @media(max-width:980px){.steps4{grid-template-columns:repeat(2,1fr);max-width:none}}
 @media(max-width:560px){.steps4{grid-template-columns:1fr;max-width:400px}}
 /* Funnel: hero price block, CTA sub-lines and the sticky mobile buy bar. */
-.heropx{display:grid;grid-template-columns:repeat(3,1fr);gap:8px;margin:4px 0 20px;max-width:460px}
-.heropx a{display:block;text-align:center;text-decoration:none;background:rgba(255,255,255,.12);border:1.5px solid rgba(255,255,255,.3);border-radius:12px;padding:11px 6px;color:#fff;transition:transform .1s,background .2s}
+.heropx{display:grid;grid-template-columns:repeat(3,1fr);gap:8px;margin:0 0 14px;max-width:460px}
+.heropx a{display:block;text-align:center;text-decoration:none;background:rgba(255,255,255,.12);border:1.5px solid rgba(255,255,255,.3);border-radius:12px;padding:9px 6px;color:#fff;transition:transform .1s,background .2s}
 .heropx a:hover{background:rgba(255,255,255,.22);transform:translateY(-2px)}
 .heropx a.best{background:#fff;border-color:var(--y1);color:var(--ink)}
 .heropx a.best:hover{background:#fff}
@@ -397,7 +397,7 @@ footer a{color:#FBEAE8}
 .heropx i{display:block;font-style:normal;font-size:.66rem;opacity:.8;margin-top:2px}
 .heropx a.best u{color:var(--blue2);opacity:1}
 @media(max-width:880px){.heropx{max-width:none}}
-.ctasub{font-size:.82rem;color:var(--muted);margin:9px 0 0;font-weight:700}
+.ctasub{font-size:.82rem;color:var(--muted);margin:9px 0 0;font-weight:700}.hero .ctasub{margin-top:7px}
 .hero .ctasub,section.blue .ctasub,.cta-band .ctasub{color:#F6E0DE}
 .buybar{position:fixed;left:0;right:0;bottom:0;z-index:60;display:none;align-items:center;gap:12px;padding:9px 13px calc(9px + env(safe-area-inset-bottom));background:rgba(255,255,255,.97);backdrop-filter:blur(6px);border-top:1px solid var(--line);box-shadow:0 -6px 20px rgba(42,20,22,.16)}
 .buybar .px{flex:1;min-width:0;line-height:1.2}
@@ -413,7 +413,7 @@ footer a{color:#FBEAE8}
 
 <header class="site">
   <div class="wrap">
-    <a class="logo" href="/glucotex/de">Gluco<b>tex</b> <span style="font-size:.62rem;color:var(--muted);font-weight:800">TEST</span></a>
+    <a class="logo" href="/glucotex/de">Gluco<b>tex</b></a>
     <nav aria-label="Abschnitte">
       <a href="#inhaltsstoffe">Inhaltsstoffe</a>
       <a href="#urteil">Unser Urteil</a>
@@ -437,7 +437,6 @@ footer a{color:#FBEAE8}
         <li>Chrom trägt zur Aufrechterhaltung eines normalen Blutzuckerspiegels bei*</li>
         <li>Magnesium trägt zur Verringerung von Müdigkeit und Ermüdung bei*</li>
         <li>Vegan, glutenfrei und ohne Gentechnik</li>
-        <li>Einmalkauf ohne Abo · 60 Tage Geld-zurück-Garantie</li>
       </ul>
       <div class="heropx">
         <a href="https://www.fasttrack39.com/PT7PBDZ4/2ZF1D3NB/" rel="sponsored nofollow noopener" target="_blank"><u>1 Packung</u><b>49,95 €</b><i>+ 4,95 € Versand</i></a>
